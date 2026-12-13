@@ -1,0 +1,12 @@
+test_add_and_reload (test_model.MonitorTests.test_add_and_reload) ... ok
+test_duplicate (test_model.MonitorTests.test_duplicate) ... ok
+test_export (test_model.MonitorTests.test_export) ... ok
+test_invalid (test_model.MonitorTests.test_invalid) ... ok
+test_seed (test_model.MonitorTests.test_seed) ... ok
+test_threshold (test_model.MonitorTests.test_threshold) ... ok
+test_trend (test_model.MonitorTests.test_trend) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.010s
+
+OK

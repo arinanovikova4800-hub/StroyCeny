@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.buildozer/
+bin/
+build/
+*.pyc
+*.spec.bak
+build/
+dist/
+.buildozer/
+__pycache__/
+*.pyc
+.venv/
+*.spec
+!buildozer.spec
